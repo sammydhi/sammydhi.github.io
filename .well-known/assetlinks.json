@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.styl.wadawardrobe",
+    "sha256_cert_fingerprints": ["F0:FD:FC:81:DA:03:EA:57:7D:E6:D3:3F:55:56:C2:FC:58:0B:9E:E0:A3:38:D0:9B:E2:1E:E7:98:13:F9:06:EE"]
+  }
+}]
